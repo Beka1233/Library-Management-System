@@ -1,0 +1,36 @@
+# Compiled Java outputs
+out/
+*.class
+*.jar
+!lib/mysql-connector-j.jar
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/shelf/
+.idea/dataSources*
+.idea/httpRequests/
+*.iml.bak
+
+# Local sensitive overrides
+db.local.properties
+
+# Temporary exports
+exports/
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Compiled Java files
+out/
+*.class
+
+# Logs
+*.log
+
+# Environment files
+.env

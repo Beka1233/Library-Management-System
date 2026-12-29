@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="mysql-connector-j">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/lib/mysql-connector-j.jar!/" />
+      <root url="jar://$USER_HOME$/Downloads/38833FF26BA1D.UnigramPreview_g9c9v27vpyspw!App/mysql-connector-j-8.1.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
